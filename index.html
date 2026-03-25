@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Antigravity Gym | Elevate Your Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Global Effects -->
+    <div class="cursor-glow"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+      <div class="loader-logo">
+        <div class="pulse-ring"></div>
+        <div class="logo-text">ANTIGRAVITY</div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass-panel">
+      <div class="logo">ANTIGRAVITY</div>
+      <div class="nav-links">
+        <a href="#hero"><span class="magnetic-text">Home</span></a>
+        <a href="#about"><span class="magnetic-text">About</span></a>
+        <a href="#programs"><span class="magnetic-text">Programs</span></a>
+        <a href="#plans"><span class="magnetic-text">Plans</span></a>
+        <a href="#trainers"><span class="magnetic-text">Trainers</span></a>
+        <a href="#gallery"><span class="magnetic-text">Gallery</span></a>
+        <a href="#contact"><span class="magnetic-text">Contact</span></a>
+      </div>
+      <a href="https://wa.me/9392799404" target="_blank" class="magnetic-btn nav-cta" style="text-decoration: none;">
+        <span class="magnetic-text">Join Now</span>
+      </a>
+      <div class="menu-toggle">
+        <i data-lucide="menu"></i>
+      </div>
+    </nav>
+
+    <main id="app">
+      <!-- Hero Section -->
+      <section id="hero" class="hero-section">
+        <canvas id="particles-bg"></canvas>
+        <div class="hero-bg"></div>
+        <div class="floating-elements">
+          <div class="float-el el-1" data-speed="0.8"></div>
+          <div class="float-el el-2" data-speed="1.2"></div>
+          <div class="float-el el-3" data-speed="0.5"></div>
+        </div>
+        
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="title-line">Transform</span>
+            <span class="title-line accent">Your Body.</span>
+            <br/>
+            <span class="title-line">Elevate</span>
+            <span class="title-line">Your Life.</span>
+          </h1>
+          <p class="hero-subtitle">Experience the future of fitness with advanced motion, elite trainers, and premium facilities.</p>
+          <div class="hero-ctas">
+            <button class="magnetic-btn primary-btn">
+              <span class="magnetic-text">Start Free Trial</span>
+            </button>
+            <button class="magnetic-btn secondary-btn">
+              <span class="magnetic-text">Explore Programs</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-text glass-panel" data-scroll="fade-up">
+              <h2 class="section-title">Beyond Physical <span class="accent">Limits</span></h2>
+              <p>We are a community of dedicated athletes pushing the boundaries of what is possible. Experience zero-gravity workouts with state-of-the-art equipment and elite trainers.</p>
+            </div>
+            <div class="about-stats">
+              <div class="stat-card glass-panel" data-scroll="fade-left" data-delay="0">
+                <h3 class="counter" data-target="5000">0</h3>
+                <p>Active Members</p>
+              </div>
+              <div class="stat-card glass-panel" data-scroll="fade-left" data-delay="0.1">
+                <h3 class="counter" data-target="15">0</h3>
+                <p>Years Experience</p>
+              </div>
+              <div class="stat-card glass-panel" data-scroll="fade-left" data-delay="0.2">
+                <h3 class="counter" data-target="120">0</h3>
+                <p>Expert Trainers</p>
+              </div>
+              <div class="stat-card glass-panel" data-scroll="fade-left" data-delay="0.3">
+                <h3 class="counter" data-target="50">0</h3>
+                <p>Workout Programs</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Programs Section -->
+      <section id="programs" class="programs-section">
+        <div class="container">
+          <h2 class="section-title text-center" data-scroll="fade-up">Elite <span class="accent">Programs</span></h2>
+          <div class="programs-grid">
+            <div class="program-card glass-panel tilt-card" data-scroll="fade-up" data-delay="0">
+              <div class="program-icon weight"><i data-lucide="dumbbell"></i></div>
+              <h3>Weight Training</h3>
+              <p>Build unshakeable strength with our elite powerlifting and bodybuilding circuits.</p>
+            </div>
+            <div class="program-card glass-panel tilt-card" data-scroll="fade-up" data-delay="0.1">
+              <div class="program-icon cardio"><i data-lucide="activity"></i></div>
+              <h3>Cardio & HIIT</h3>
+              <p>Push your cardiovascular limits and incinerate fat with high-intensity interval training.</p>
+            </div>
+            <div class="program-card glass-panel tilt-card" data-scroll="fade-up" data-delay="0.2">
+              <div class="program-icon crossfit"><i data-lucide="users"></i></div>
+              <h3>CrossFit</h3>
+              <p>Join the hardcore functional fitness movement. Prepare for the unknown and unknowable.</p>
+            </div>
+            <div class="program-card glass-panel tilt-card" data-scroll="fade-up" data-delay="0.3">
+              <div class="program-icon pt"><i data-lucide="map-pin"></i></div>
+              <h3>Personal Training</h3>
+              <p>1-on-1 coaching customized to your exact biomechanical needs and goals.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Membership Plans -->
+      <section id="plans" class="plans-section">
+        <div class="container text-center">
+          <h2 class="section-title" data-scroll="fade-up">Membership <span class="accent">Plans</span></h2>
+          <div class="billing-toggle" data-scroll="fade-up" data-delay="0.1">
+            <span class="l-label">Monthly</span>
+            <div class="toggle-switch glass-panel" id="billing-toggle">
+              <div class="toggle-knob"></div>
+            </div>
+            <span class="r-label">Yearly <span class="discount">-20%</span></span>
+          </div>
+          
+          <div class="plans-grid">
+            <div class="plan-card glass-panel" data-scroll="fade-up" data-delay="0">
+              <h3>Standard</h3>
+              <div class="price"><span class="currency">$</span><span class="amount" data-monthly="49" data-yearly="39">49</span><span class="period">/mo</span></div>
+              <ul class="plan-features">
+                <li><i data-lucide="check"></i> Fixed Weights & Machines</li>
+                <li><i data-lucide="check"></i> Locker Room Access</li>
+                <li class="disabled"><i data-lucide="x"></i> Classes & Programs</li>
+                <li class="disabled"><i data-lucide="x"></i> Sauna & Recovery</li>
+              </ul>
+              <button class="magnetic-btn secondary-btn"><span class="magnetic-text">Choose Plan</span></button>
+            </div>
+            <div class="plan-card glass-panel featured" data-scroll="fade-up" data-delay="0.1">
+              <div class="plan-badge">Most Popular</div>
+              <h3>Elite</h3>
+              <div class="price"><span class="currency">$</span><span class="amount" data-monthly="89" data-yearly="69">89</span><span class="period">/mo</span></div>
+              <ul class="plan-features">
+                <li><i data-lucide="check"></i> 24/7 All Access</li>
+                <li><i data-lucide="check"></i> All Group Classes</li>
+                <li><i data-lucide="check"></i> Sauna & Recovery</li>
+                <li class="disabled"><i data-lucide="x"></i> 1-on-1 PT Sessions</li>
+              </ul>
+              <button class="magnetic-btn primary-btn"><span class="magnetic-text">Choose Plan</span></button>
+            </div>
+            <div class="plan-card glass-panel" data-scroll="fade-up" data-delay="0.2">
+              <h3>Titan</h3>
+              <div class="price"><span class="currency">$</span><span class="amount" data-monthly="149" data-yearly="119">149</span><span class="period">/mo</span></div>
+              <ul class="plan-features">
+                <li><i data-lucide="check"></i> 24/7 All Access</li>
+                <li><i data-lucide="check"></i> Unlimited Classes</li>
+                <li><i data-lucide="check"></i> Guided Recovery Center</li>
+                <li><i data-lucide="check"></i> 4 PT Sessions/mo</li>
+              </ul>
+              <button class="magnetic-btn secondary-btn"><span class="magnetic-text">Choose Plan</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trainers Section -->
+      <section id="trainers" class="trainers-section">
+        <div class="container">
+          <div class="trainers-header" data-scroll="fade-up">
+            <h2 class="section-title">Meet the <span class="accent">Trainers</span></h2>
+            <p>Our elite coaching staff is here to break your limits.</p>
+          </div>
+          <div class="trainers-grid">
+            <div class="trainer-card" data-scroll="fade-up" data-delay="0">
+              <div class="trainer-img bg-cyan"></div>
+              <div class="trainer-info glass-panel">
+                <h3>Alex Cross</h3>
+                <p>Powerlifting</p>
+              </div>
+            </div>
+            <div class="trainer-card" data-scroll="fade-up" data-delay="0.1">
+              <div class="trainer-img bg-orange"></div>
+              <div class="trainer-info glass-panel">
+                <h3>Sarah Connor</h3>
+                <p>CrossFit Athlete</p>
+              </div>
+            </div>
+            <div class="trainer-card" data-scroll="fade-up" data-delay="0.2">
+              <div class="trainer-img bg-gray"></div>
+              <div class="trainer-info glass-panel">
+                <h3>David Miller</h3>
+                <p>Mobility & Yoga</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="testimonials-section">
+        <div class="container">
+          <h2 class="section-title text-center" data-scroll="fade-up">Success <span class="accent">Stories</span></h2>
+          <div class="testimonials-slider" data-scroll="fade-up" data-delay="0.1">
+            <div class="testimonial-card glass-panel">
+              <div class="stars">★★★★★</div>
+              <p>"The zero-gravity lifting platforms changed my life. I've broken all my PRs in just 3 months here."</p>
+              <h4>- Marcus J.</h4>
+            </div>
+            <div class="testimonial-card glass-panel">
+              <div class="stars">★★★★★</div>
+              <p>"Elite trainers who actually understand biomechanics. The recovery center is from another planet."</p>
+              <h4>- Elena R.</h4>
+            </div>
+            <div class="testimonial-card glass-panel">
+              <div class="stars">★★★★★</div>
+              <p>"I've been to luxury gyms, but Antigravity is next level. The magnetic resistance machines are incredible."</p>
+              <h4>- James T.</h4>
+            </div>
+            <div class="testimonial-card glass-panel">
+              <div class="stars">★★★★★</div>
+              <p>"The energy in the CrossFit box is unmatched. Truly a futuristic fitness experience."</p>
+              <h4>- Sophia L.</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery" class="gallery-section">
+        <div class="gallery-grid">
+          <div class="gallery-item" data-scroll="fade-up" data-delay="0">
+            <div class="gallery-img g-1"></div>
+            <div class="gallery-overlay"><i data-lucide="maximize"></i></div>
+          </div>
+          <div class="gallery-item" data-scroll="fade-up" data-delay="0.1">
+            <div class="gallery-img g-2"></div>
+            <div class="gallery-overlay"><i data-lucide="maximize"></i></div>
+          </div>
+          <div class="gallery-item" data-scroll="fade-up" data-delay="0.2">
+            <div class="gallery-img g-3"></div>
+            <div class="gallery-overlay"><i data-lucide="maximize"></i></div>
+          </div>
+          <div class="gallery-item" data-scroll="fade-up" data-delay="0.3">
+            <div class="gallery-img g-4"></div>
+            <div class="gallery-overlay"><i data-lucide="maximize"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info" data-scroll="fade-left">
+              <h2 class="section-title">Join The <span class="accent">Movement</span></h2>
+              <p class="mb-4">Ready to elevate your life? Reach out to us for membership inquiries, personal training details, or to schedule a tour of our futuristic facility.</p>
+              <div class="info-item">
+                <i data-lucide="map-pin"></i>
+                <span>Sector 7G, Neo City 2055</span>
+              </div>
+              <div class="info-item">
+                <i data-lucide="mail"></i>
+                <span>hello@antigravity.gym</span>
+              </div>
+            </div>
+            <div class="contact-form glass-panel" data-scroll="fade-left" data-delay="0.2">
+              <form id="neo-form">
+                <div class="input-group">
+                  <input type="text" id="name" required>
+                  <label for="name">Full Name</label>
+                </div>
+                <div class="input-group">
+                  <input type="email" id="email" required>
+                  <label for="email">Email Address</label>
+                </div>
+                <div class="input-group">
+                  <textarea id="message" rows="4" required></textarea>
+                  <label for="message">Your Message</label>
+                </div>
+                <button type="submit" class="magnetic-btn primary-btn" style="width: 100%;">
+                  <span class="magnetic-text">Send Message</span>
+                </button>
+              </form>
+            </div>
+          </div>
+          
+          <div class="map-container glass-panel" data-scroll="fade-up" style="margin-top: 4rem; border-radius: 16px; overflow: hidden; padding: 0.5rem; filter: brightness(0.8) contrast(1.1) invert(90%) hue-rotate(180deg);">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10292.051398188172!2d-122.420839!3d37.7749295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050f14!2sSan%20Francisco%2C%20CA%2C%20USA!5e0!3m2!1sen!2s!4v1689123456789!5m2!1sen!2s" width="100%" height="400" style="border:0; border-radius: 12px; pointer-events: auto;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer"></iframe>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container text-center">
+        <div class="logo mb-2">ANTIGRAVITY</div>
+        <p>© 2055 Antigravity Gym. All rights reserved. Built for the future.</p>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
